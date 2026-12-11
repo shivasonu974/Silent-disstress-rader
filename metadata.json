@@ -1,0 +1,6 @@
+{
+  "name": "Silent Distress Radar",
+  "description": "Early-warning student engagement and faculty mentoring dashboard for identifying students needing timely academic or personal check-ins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
